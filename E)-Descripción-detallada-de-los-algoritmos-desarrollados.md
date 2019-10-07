@@ -1,0 +1,1 @@
+No se emplearon algoritmos complejos en este proyecto
