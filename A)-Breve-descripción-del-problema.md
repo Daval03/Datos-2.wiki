@@ -1,1 +1,5 @@
-x
+En el presente proyecto programado se le pide a un estudiante de la carrera de ingeniería en computadores, el desarrollar una aplicación en el lenguaje c/c++ que le permita visualizar metadata de película y series de televisión, donde solo se mantenga en memoria cierta cantidad de información sobre estos datos.
+                                                  
+En la aplicación se debe poder clickear en cada cuadro de la película o serie, para poder ver la información mas detallada sobre esta, junto a la opción de poder ver el póster de esta serie que saldría del link de la pagina web de esta. Junto a la opción de poder ver el trailer de esta película.
+                                      
+La aplicación también debe tener la opción de poder cargar toda la información, para verla en el modo de scroll infinito, para compararlo contra el modo de paguinacion donde este solo tendrá cargado la pagina anterior, la actual y la siguiente.
