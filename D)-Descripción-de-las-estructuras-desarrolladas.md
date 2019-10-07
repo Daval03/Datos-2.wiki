@@ -1,0 +1,5 @@
+_**Lista Simple**_ : Es una estructura de datos más simple que existen, ya que sirven para almacenar información, donde estas están formadas por nodos y cada elemento de esta poseen solo una referencia y un solo enlace, que es con el elemento que se encuentra adelante de este.                                                                                     
+![](https://www.geeksforgeeks.org/wp-content/uploads/gq/2013/03/Linkedlist.png)                                          
+En el proyecto esta fue empleada para una variedad de funciones de almacenamiento, como por ejemplo una lista simple que me almacena todos los elementos visuales, es decir de interfaz, para poder luego tomar estas referencias en la lista y no tener que definir un ID por cada elemento gráfico en la interfaz.
+                                                
+_**Vectores**_: Son una forma de almacenar datos que permiten contener una serie de valores del mismo tipo, cada uno de los valores contenidos tiene una posición asociada que se usará para accederlos. Está posición o índice será siempre un número entero positivo.
